@@ -77,6 +77,17 @@ I'm **Kunj Bosamiya** (`@kunj848`), an MCA student learning software development
   </tr>
 </table>
 
+## 🧊 3D Contribution Profile
+
+<p align="center">
+  <img
+    src="./profile-3d-contrib/profile-green-animate.svg"
+    width="95%"
+    alt="Animated 3D visualization of my GitHub contributions"
+  />
+</p>
+<p align="center"><sub>Generated and refreshed daily with GitHub Actions.</sub></p>
+
 ## 📈 GitHub at a Glance
 
 <p align="center">
