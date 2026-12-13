@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">MERN learning architecture</title>
+  <desc id="desc">Four connected nodes show a React client, Express API, Node.js service, and MongoDB database.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#020617"/><stop offset="1" stop-color="#172554"/></linearGradient>
+    <linearGradient id="line"><stop stop-color="#22D3EE"/><stop offset="1" stop-color="#7C3AED"/></linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)" stroke="#334155"/>
+  <g fill="none" stroke="url(#line)" stroke-width="3">
+    <path d="M274 150h82m275 0h82m275 0h82" stroke-dasharray="9 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="-38" dur="2.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M274 150h82m275 0h82m275 0h82" stroke-opacity=".25" stroke-width="10"/>
+  </g>
+  <g font-family="sans-serif" text-anchor="middle">
+    <g transform="translate(54 78)"><rect width="220" height="144" rx="18" fill="#0F172A" stroke="#22D3EE" stroke-width="2"/><circle cx="110" cy="50" r="24" fill="#22D3EE" fill-opacity=".16" stroke="#22D3EE"/><text x="110" y="56" fill="#22D3EE" font-size="20" font-weight="700">R</text><text x="110" y="101" fill="#F8FAFC" font-size="23" font-weight="700">React</text><text x="110" y="126" fill="#94A3B8" font-size="14">Frontend</text></g>
+    <g transform="translate(356 78)"><rect width="220" height="144" rx="18" fill="#0F172A" stroke="#7C3AED" stroke-width="2"/><circle cx="110" cy="50" r="24" fill="#7C3AED" fill-opacity=".2" stroke="#A78BFA"/><text x="110" y="56" fill="#C4B5FD" font-size="20" font-weight="700">Ex</text><text x="110" y="101" fill="#F8FAFC" font-size="23" font-weight="700">Express</text><text x="110" y="126" fill="#94A3B8" font-size="14">REST API</text></g>
+    <g transform="translate(658 78)"><rect width="220" height="144" rx="18" fill="#0F172A" stroke="#10B981" stroke-width="2"/><circle cx="110" cy="50" r="24" fill="#10B981" fill-opacity=".18" stroke="#34D399"/><text x="110" y="56" fill="#6EE7B7" font-size="20" font-weight="700">N</text><text x="110" y="101" fill="#F8FAFC" font-size="23" font-weight="700">Node.js</text><text x="110" y="126" fill="#94A3B8" font-size="14">Backend runtime</text></g>
+    <g transform="translate(960 78)"><rect width="220" height="144" rx="18" fill="#0F172A" stroke="#10B981" stroke-width="2"/><circle cx="110" cy="50" r="24" fill="#10B981" fill-opacity=".18" stroke="#34D399"/><ellipse cx="110" cy="42" rx="14" ry="6" fill="none" stroke="#6EE7B7" stroke-width="2"/><path d="M96 42v17c0 8 28 8 28 0V42m-28 8c0 8 28 8 28 0" fill="none" stroke="#6EE7B7" stroke-width="2"/><text x="110" y="101" fill="#F8FAFC" font-size="23" font-weight="700">MongoDB</text><text x="110" y="126" fill="#94A3B8" font-size="14">Database</text></g>
+  </g>
+  <circle r="5" fill="#F8FAFC"><animateMotion dur="5s" repeatCount="indefinite" path="M274 150H356M576 150H658M878 150H960"/></circle>
+</svg>

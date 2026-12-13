@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+  <title id="title">Software development workflow</title>
+  <desc id="desc">Eight-step lifecycle from planning and design through development, testing, deployment, and monitoring.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#020617"/><stop offset="1" stop-color="#111827"/></linearGradient><linearGradient id="flow"><stop stop-color="#22D3EE"/><stop offset="1" stop-color="#7C3AED"/></linearGradient></defs>
+  <rect width="1200" height="390" rx="24" fill="url(#bg)" stroke="#334155"/>
+  <g fill="none" stroke="url(#flow)" stroke-width="3" stroke-dasharray="7 8">
+    <path d="M280 112h40m240 0h40m240 0h40m120 64v50m-40 62H740m-240 0H420m-240 0H140"/>
+    <animate attributeName="stroke-dashoffset" from="0" to="-30" dur="2.5s" repeatCount="indefinite"/>
+  </g>
+  <g font-family="sans-serif" text-anchor="middle">
+    <g transform="translate(40 58)"><rect width="240" height="108" rx="18" fill="#0F172A" stroke="#22D3EE"/><text x="120" y="45" fill="#67E8F9" font-size="18" font-weight="700">01 · Plan</text><text x="120" y="74" fill="#94A3B8" font-size="14">Scope &amp; requirements</text></g>
+    <g transform="translate(320 58)"><rect width="240" height="108" rx="18" fill="#0F172A" stroke="#7C3AED"/><text x="120" y="45" fill="#C4B5FD" font-size="18" font-weight="700">02 · Design</text><text x="120" y="74" fill="#94A3B8" font-size="14">UX &amp; interface</text></g>
+    <g transform="translate(600 58)"><rect width="240" height="108" rx="18" fill="#0F172A" stroke="#2563EB"/><text x="120" y="45" fill="#93C5FD" font-size="18" font-weight="700">03 · Develop</text><text x="120" y="74" fill="#94A3B8" font-size="14">Build in small steps</text></g>
+    <g transform="translate(880 58)"><rect width="240" height="108" rx="18" fill="#0F172A" stroke="#10B981"/><text x="120" y="45" fill="#6EE7B7" font-size="18" font-weight="700">04 · Integrate</text><text x="120" y="74" fill="#94A3B8" font-size="14">APIs &amp; data</text></g>
+    <g transform="translate(880 228)"><rect width="240" height="108" rx="18" fill="#0F172A" stroke="#F59E0B"/><text x="120" y="45" fill="#FCD34D" font-size="18" font-weight="700">05 · Test</text><text x="120" y="74" fill="#94A3B8" font-size="14">Verify &amp; refine</text></g>
+    <g transform="translate(600 228)"><rect width="240" height="108" rx="18" fill="#0F172A" stroke="#7C3AED"/><text x="120" y="45" fill="#C4B5FD" font-size="18" font-weight="700">06 · Version</text><text x="120" y="74" fill="#94A3B8" font-size="14">Git &amp; GitHub</text></g>
+    <g transform="translate(320 228)"><rect width="240" height="108" rx="18" fill="#0F172A" stroke="#22D3EE"/><text x="120" y="45" fill="#67E8F9" font-size="18" font-weight="700">07 · Deploy</text><text x="120" y="74" fill="#94A3B8" font-size="14">Release responsibly</text></g>
+    <g transform="translate(40 228)"><rect width="240" height="108" rx="18" fill="#0F172A" stroke="#10B981"/><text x="120" y="45" fill="#6EE7B7" font-size="18" font-weight="700">08 · Monitor</text><text x="120" y="74" fill="#94A3B8" font-size="14">Learn from feedback</text></g>
+  </g>
+  <circle r="5" fill="#F8FAFC"><animateMotion dur="10s" repeatCount="indefinite" path="M280 112H320M560 112H600M840 112H880M1000 166V228H880M880 282H840M600 282H560M320 282H280"/></circle>
+</svg>

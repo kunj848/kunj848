@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" role="img" aria-labelledby="title desc">
+  <title id="title">Mobile development exploration</title>
+  <desc id="desc">A smartphone application concept connected to an API and cloud services.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#020617"/><stop offset="1" stop-color="#1E1B4B"/></linearGradient>
+    <linearGradient id="screen" x2="1" y2="1"><stop stop-color="#312E81"/><stop offset="1" stop-color="#0F172A"/></linearGradient>
+  </defs>
+  <rect width="900" height="390" rx="24" fill="url(#bg)" stroke="#334155"/>
+  <circle cx="450" cy="190" r="152" fill="#7C3AED" opacity=".08"/>
+  <g transform="translate(105 36)">
+    <rect width="220" height="318" rx="32" fill="#020617" stroke="#64748B" stroke-width="4"/>
+    <rect x="14" y="20" width="192" height="276" rx="20" fill="url(#screen)"/>
+    <rect x="81" y="8" width="58" height="8" rx="4" fill="#64748B"/>
+    <text x="34" y="60" fill="#F8FAFC" font-family="sans-serif" font-size="17" font-weight="700">Petora</text>
+    <rect x="30" y="78" width="160" height="94" rx="14" fill="#22D3EE" fill-opacity=".16" stroke="#22D3EE" stroke-opacity=".6"/>
+    <circle cx="79" cy="123" r="24" fill="#10B981" fill-opacity=".55"/>
+    <path d="M63 125c0-14 8-21 17-21s16 7 16 21c-6-4-11-3-16 0-5-3-11-4-17 0z" fill="#F8FAFC"/>
+    <text x="110" y="119" fill="#F8FAFC" font-family="sans-serif" font-size="12">Find a friend</text>
+    <text x="110" y="139" fill="#94A3B8" font-family="sans-serif" font-size="10">Explore adoption</text>
+    <rect x="30" y="188" width="160" height="14" rx="7" fill="#334155"/><rect x="30" y="214" width="122" height="10" rx="5" fill="#475569"/>
+    <rect x="30" y="240" width="72" height="28" rx="14" fill="#7C3AED"/><text x="66" y="258" text-anchor="middle" fill="#fff" font-family="sans-serif" font-size="11">Explore</text>
+  </g>
+  <g fill="none" stroke="#22D3EE" stroke-width="2" stroke-dasharray="7 8">
+    <path d="M354 137h156"/><path d="M510 137l70-68"/><path d="M510 137l70 82"/>
+    <path d="M354 260h142"/>
+  </g>
+  <circle cx="354" cy="137" r="5" fill="#22D3EE"/><circle cx="510" cy="137" r="5" fill="#22D3EE"/>
+  <g font-family="sans-serif" text-anchor="middle">
+    <rect x="580" y="35" width="240" height="74" rx="16" fill="#0F172A" stroke="#7C3AED"/><text x="700" y="67" fill="#C4B5FD" font-size="19" font-weight="700">API Services</text><text x="700" y="91" fill="#94A3B8" font-size="13">React Native · Expo (exploring)</text>
+    <rect x="580" y="183" width="240" height="74" rx="16" fill="#0F172A" stroke="#10B981"/><text x="700" y="215" fill="#6EE7B7" font-size="19" font-weight="700">Cloud Data</text><text x="700" y="239" fill="#94A3B8" font-size="13">Firebase (learning)</text>
+    <rect x="500" y="282" width="320" height="56" rx="16" fill="#0F172A" stroke="#334155"/><text x="660" y="316" fill="#F8FAFC" font-size="16">Android · Java · Mobile UI</text>
+  </g>
+  <circle r="4" fill="#F8FAFC"><animateMotion dur="3.5s" repeatCount="indefinite" path="M354 137H510"/></circle>
+</svg>

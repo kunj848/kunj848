@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Representative deployment pipeline</title>
+  <desc id="desc">A learning diagram from developer workstation through version control, CI, hosting, DNS, and end users.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#020617"/><stop offset="1" stop-color="#111827"/></linearGradient><linearGradient id="flow"><stop stop-color="#22D3EE"/><stop offset="1" stop-color="#10B981"/></linearGradient></defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)" stroke="#334155"/>
+  <path d="M150 140h180m180 0h180m180 0h180m-810 0v95m180-95v95m180-95v95m180-95v95m180-95v95" fill="none" stroke="url(#flow)" stroke-width="3" stroke-dasharray="8 8">
+    <animate attributeName="stroke-dashoffset" from="0" to="-32" dur="3s" repeatCount="indefinite"/>
+  </path>
+  <g font-family="sans-serif" text-anchor="middle">
+    <g transform="translate(40 74)"><rect width="180" height="132" rx="16" fill="#0F172A" stroke="#22D3EE"/><text x="90" y="47" fill="#22D3EE" font-size="25">⌘</text><text x="90" y="79" fill="#F8FAFC" font-size="17" font-weight="700">Workstation</text><text x="90" y="104" fill="#94A3B8" font-size="13">Code &amp; test</text></g>
+    <g transform="translate(220 74)"><rect width="180" height="132" rx="16" fill="#0F172A" stroke="#7C3AED"/><text x="90" y="47" fill="#C4B5FD" font-size="25">⑂</text><text x="90" y="79" fill="#F8FAFC" font-size="17" font-weight="700">GitHub</text><text x="90" y="104" fill="#94A3B8" font-size="13">Version control</text></g>
+    <g transform="translate(400 74)"><rect width="180" height="132" rx="16" fill="#0F172A" stroke="#2563EB"/><text x="90" y="47" fill="#60A5FA" font-size="25">⚙</text><text x="90" y="79" fill="#F8FAFC" font-size="17" font-weight="700">CI / CD</text><text x="90" y="104" fill="#94A3B8" font-size="13">GitHub Actions</text></g>
+    <g transform="translate(580 74)"><rect width="180" height="132" rx="16" fill="#0F172A" stroke="#10B981"/><text x="90" y="47" fill="#6EE7B7" font-size="25">☁</text><text x="90" y="79" fill="#F8FAFC" font-size="17" font-weight="700">Hosting</text><text x="90" y="104" fill="#94A3B8" font-size="13">Render · Vercel*</text></g>
+    <g transform="translate(760 74)"><rect width="180" height="132" rx="16" fill="#0F172A" stroke="#22D3EE"/><text x="90" y="47" fill="#22D3EE" font-size="25">◎</text><text x="90" y="79" fill="#F8FAFC" font-size="17" font-weight="700">DNS &amp; HTTPS</text><text x="90" y="104" fill="#94A3B8" font-size="13">Domain routing*</text></g>
+    <g transform="translate(940 74)"><rect width="180" height="132" rx="16" fill="#0F172A" stroke="#7C3AED"/><text x="90" y="47" fill="#C4B5FD" font-size="25">↗</text><text x="90" y="79" fill="#F8FAFC" font-size="17" font-weight="700">Users</text><text x="90" y="104" fill="#94A3B8" font-size="13">Live application</text></g>
+    <rect x="300" y="245" width="270" height="66" rx="14" fill="#0F172A" stroke="#334155"/><text x="435" y="273" fill="#F8FAFC" font-size="15">Optional data services</text><text x="435" y="295" fill="#94A3B8" font-size="13">MongoDB Atlas · Firebase</text>
+    <text x="600" y="337" fill="#64748B" font-size="12">*Representative learning architecture; not every project uses these services.</text>
+  </g>
+  <circle r="5" fill="#F8FAFC"><animateMotion dur="7s" repeatCount="indefinite" path="M220 140H940"/></circle>
+</svg>

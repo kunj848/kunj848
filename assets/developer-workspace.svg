@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" role="img" aria-labelledby="title desc">
+  <title id="title">Developer workspace</title>
+  <desc id="desc">A laptop displaying code beside a small terminal and desk plant.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111827"/><stop offset="1" stop-color="#1E1B4B"/></linearGradient>
+    <linearGradient id="screen" x1="0" x2="1" y2="1"><stop stop-color="#0F172A"/><stop offset="1" stop-color="#172554"/></linearGradient>
+    <linearGradient id="glow" x1="0" x2="1"><stop stop-color="#22D3EE"/><stop offset="1" stop-color="#7C3AED"/></linearGradient>
+  </defs>
+  <rect x="10" y="10" width="740" height="450" rx="26" fill="url(#panel)" stroke="#334155"/>
+  <circle cx="660" cy="100" r="74" fill="#7C3AED" opacity=".09"><animate attributeName="r" values="68;78;68" dur="8s" repeatCount="indefinite"/></circle>
+  <rect x="104" y="71" width="450" height="270" rx="18" fill="#020617" stroke="#64748B" stroke-width="3"/>
+  <rect x="119" y="87" width="420" height="239" rx="8" fill="url(#screen)"/>
+  <circle cx="139" cy="106" r="4" fill="#FB7185"/><circle cx="154" cy="106" r="4" fill="#FBBF24"/><circle cx="169" cy="106" r="4" fill="#34D399"/>
+  <path d="M130 125h398" stroke="#475569"/>
+  <g font-family="monospace" font-size="14">
+    <text x="140" y="158" fill="#7C3AED">const</text><text x="188" y="158" fill="#F8FAFC"> developer = {</text>
+    <text x="158" y="184" fill="#22D3EE">name:</text><text x="205" y="184" fill="#10B981">'Kunj'</text>
+    <text x="158" y="210" fill="#22D3EE">focus:</text><text x="208" y="210" fill="#10B981">'build &amp; learn'</text>
+    <text x="140" y="236" fill="#F8FAFC">};</text>
+    <text x="140" y="278" fill="#94A3B8">$ git status</text><text x="140" y="302" fill="#10B981">ready to build</text>
+  </g>
+  <path d="M72 354h512l-48 38H120z" fill="#334155" stroke="#64748B" stroke-width="2"/>
+  <path d="M285 358h94l-9 10h-76z" fill="#0F172A"/>
+  <rect x="584" y="214" width="112" height="118" rx="12" fill="#020617" stroke="#22D3EE" stroke-opacity=".65"/>
+  <circle cx="606" cy="238" r="5" fill="#10B981"/><text x="620" y="243" fill="#94A3B8" font-family="monospace" font-size="12">terminal</text>
+  <path d="M601 267l8 6-8 6m14 0h32" fill="none" stroke="#22D3EE" stroke-width="2"/>
+  <text x="600" y="307" fill="#F8FAFC" font-family="monospace" font-size="12">learn();</text>
+  <path d="M637 194c-4-31 6-49 25-63m-22 66c-24-20-26-37-15-51m18 51c18-21 34-28 47-24" fill="none" stroke="#10B981" stroke-width="5" stroke-linecap="round"/>
+  <path d="M625 196h58l-8 18h-42z" fill="#065F46" stroke="#34D399"/>
+  <g fill="#22D3EE"><circle cx="645" cy="97" r="4"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle><circle cx="701" cy="145" r="3"/></g>
+  <text x="104" y="429" fill="#94A3B8" font-family="sans-serif" font-size="18">Plan  ·  Build  ·  Test  ·  Learn</text>
+</svg>
