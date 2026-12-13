@@ -1,185 +1,110 @@
-<!-- ================= HERO ================= -->
-<h1 align="center" style="margin-bottom:6px;">🙏 जय श्री कृष्ण</h1>
-
-<h2 align="center" style="margin-top:0;">
-Hi, I'm <span style="color:#7AA2F7;">Kunj Bosamiya</span> 👋
-</h2>
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:312E81,100:7C3AED&height=240&section=header&text=Kunj%20Bosamiya&fontSize=52&fontColor=F8FAFC&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%7C%20Python%20Enthusiast&descSize=18&descAlignY=58"
+    width="100%"
+    alt="Animated purple gradient banner introducing Kunj Bosamiya"
+  />
 </p>
 
-<p align="center" style="opacity:0.9;">
-<b>Eager Full Stack & Python Developer • Learning by Building Real Projects</b>
+<h1 align="center">🙏 जय श्री कृष्ण</h1>
+
+<p align="center">
+  <a href="https://readme-typing-svg.demolab.com">
+    <img
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1100&color=7AA2F7&center=true&vCenter=true&width=650&lines=MCA+Student+%7C+Full-Stack+%26+Python+Developer;Learning+by+Building+Real-World+Projects;Turning+Ideas+into+Useful+Software"
+      alt="MCA student, full-stack and Python developer, learning by building projects"
+    />
+  </a>
 </p>
 
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=4&section=header" width="85%" />
-</p>
-
-<!-- ================= ABOUT ================= -->
-<h2>🧑‍💻 About Me</h2>
-
-<div style="
-background:linear-gradient(145deg,#1A1B26,#16161E);
-padding:28px;
-border-radius:20px;
-border:1px solid #2A2E45;
-line-height:1.75;
-">
-
-<b>Hello! I'm Kunj Bosamiya</b> (<code>@kunj848</code>)  
-A passionate <b>MCA student</b> learning software development by building real-world projects 🚀  
-
-<ul>
-<li>🎓 MCA Student</li>
-<li>💻 HTML, CSS, JavaScript, PHP, MySQL, Python</li>
-<li>🌱 Learning Laravel, React, TypeScript, Git & Testing</li>
-<li>🔭 Building portfolio & production-ready projects</li>
-<li>✍️ Writing notes & mini guides while learning</li>
-</ul>
-
-</div>
-
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3" width="70%" />
-</p>
-
-<!-- ================= WHAT I DO ================= -->
-<h2>🎯 What I Do</h2>
-
-<div style="
-background:linear-gradient(145deg,#1A1B26,#16161E);
-padding:28px;
-border-radius:20px;
-border:1px solid #2A2E45;
-line-height:1.75;
-">
-
-<ul>
-<li>⚡ Build modern frontend apps using React</li>
-<li>🔗 Develop REST APIs & backend logic</li>
-<li>🛠 Practice Git, GitHub & deployments</li>
-<li>📦 Learn full project lifecycle (code → deploy)</li>
-</ul>
-
-</div>
-
----
-
-<!-- ================= TECH STACK ================= -->
-<h2>🧰 Tech Stack</h2>
-
-<h4>Core Technologies</h4>
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,php,laravel,python,ts,java" />
-</p>
-
-<h4>Tools, Databases & Platforms</h4>
-<p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,mysql,postgres,mongodb,sqlite,flask,bootstrap,vscode,androidstudio,vercel" />
+  <a href="https://github.com/kunj848">
+    <img src="https://img.shields.io/badge/GitHub-kunj848-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub: kunj848" />
+  </a>
+  <a href="https://www.linkedin.com/in/bosamiya-kunj-080153221/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+  </a>
+  <a href="mailto:bosamiyakunj936@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" />
+  </a>
 </p>
 
 ---
 
-<!-- ================= PROJECTS ================= -->
-<h2>📂 Projects</h2>
+## 👋 About Me
 
-<table width="100%" cellspacing="16">
-<tr>
+I'm **Kunj Bosamiya** (`@kunj848`), an MCA student learning software development by building practical projects. I enjoy working across the frontend and backend, exploring Python, and improving my projects through testing and deployment.
 
-<td width="50%" valign="top">
-<div style="
-background:linear-gradient(145deg,#1A1B26,#16161E);
-padding:24px;
-border-radius:18px;
-border:1px solid #2A2E45;
-">
-<h3>🍔 Crave Crunches</h3>
-<p>Modern & professional food business platform to boost online presence.</p>
-<a href="https://github.com/kunj848/Crave-Crunches"><b>🔗 View Repository</b></a>
-</div>
-</td>
+- 🎓 MCA student
+- 💻 Working with HTML, CSS, JavaScript, PHP, MySQL, and Python
+- 🌱 Learning React, Laravel, TypeScript, Git, and software testing
+- 🚀 Building portfolio projects and documenting what I learn
 
-<td width="50%" valign="top">
-<div style="
-background:linear-gradient(145deg,#1A1B26,#16161E);
-padding:24px;
-border-radius:18px;
-border:1px solid #2A2E45;
-">
-<h3>🛕 Path Of Puny</h3>
-<p>Professional temple management system with clean UI & backend.</p>
-<a href="https://github.com/kunj848/Path-Of-Puny"><b>🔗 View Repository</b></a>
-</div>
-</td>
+## 🧰 Tech Stack
 
-</tr>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,php,laravel,python,ts,java" alt="HTML, CSS, JavaScript, React, PHP, Laravel, Python, TypeScript, and Java" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,mysql,postgres,mongodb,sqlite,flask,bootstrap,vscode,androidstudio,vercel" alt="Git, GitHub, databases, Flask, Bootstrap, VS Code, Android Studio, and Vercel" />
+</p>
+
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🍔 Crave Crunches</h3>
+      <p>A modern web presence for a food business, designed to showcase its brand and offerings.</p>
+      <a href="https://github.com/kunj848/Crave-Crunches">View repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛕 Path Of Puny</h3>
+      <p>A temple management project focused on a clear user experience and practical backend features.</p>
+      <a href="https://github.com/kunj848/Path-Of-Puny">View repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📊 Red &amp; White Python Projects</h3>
+      <p>Coursework and Python exercises, including a stock-price dashboard with six chart types.</p>
+      <a href="https://github.com/kunj848/RedAndWhite/tree/main/final_pr">Explore the project →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎯 Currently Exploring</h3>
+      <p>React component architecture, REST APIs, unit testing, TypeScript, and Python automation.</p>
+    </td>
+  </tr>
 </table>
 
----
-
-<!-- ================= LEARNING ================= -->
-<h2>📚 Currently Learning</h2>
-
-<div style="
-background:linear-gradient(145deg,#1A1B26,#16161E);
-padding:28px;
-border-radius:20px;
-border:1px solid #2A2E45;
-">
-
-<ul>
-<li>⚛ React & Component Architecture</li>
-<li>🧠 Node.js & REST APIs</li>
-<li>🧪 Unit Testing</li>
-<li>📦 TypeScript</li>
-<li>🐍 Python Automation</li>
-</ul>
-
-</div>
-
----
-
-<!-- ================= CONNECT ================= -->
-<h2>🔗 Connect With Me</h2>
+## 📈 GitHub at a Glance
 
 <p align="center">
-<a href="https://www.linkedin.com/in/bosamiya-kunj-080153221/">
-<img src="https://skillicons.dev/icons?i=linkedin" width="48"/>
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="mailto:bosamiyakunj936@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" width="48"/>
-</a>
+  <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api?username=kunj848&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+    alt="GitHub profile statistics for kunj848"
+  />
+  <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=kunj848&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Most-used programming languages for kunj848"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=kunj848&theme=tokyo-night&hide_border=true&area=true"
+    width="95%"
+    alt="GitHub contribution activity graph"
+  />
 </p>
 
 ---
 
-<!-- ================= GITHUB STATS ================= -->
-
----
-
-<!-- ================= DEV JOKE ================= -->
-<h2 align="center">😄 Dev Joke</h2>
-
-<div align="center" style="
-background:linear-gradient(145deg,#1A1B26,#16161E);
-padding:28px;
-border-radius:20px;
-border:1px solid rgba(122,162,247,0.6);
-width:78%;
-line-height:1.7;
-">
-<b>❓ What is <code>localhost</code>?</b><br><br>
-💬 A place where everything works perfectly…<br>
-until production 😄
-</div>
-
----
-
-<!-- ================= FOOTER ================= -->
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=140&section=footer&text=Thanks+for+visiting!+Happy+Coding+🚀&fontSize=26&animation=fadeIn" />
+  <i>Thanks for stopping by — keep learning, keep building, and keep sharing. ✨</i>
 </p>
-
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=kunj848&style=for-the-badge&color=blue" />
+  <img src="https://komarev.com/ghpvc/?username=kunj848&style=flat-square&color=7C3AED" alt="Profile views" />
 </p>
