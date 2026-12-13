@@ -11,6 +11,10 @@ on:
     - cron: "0 18 * * *"
   workflow_dispatch:
 
+concurrency:
+  group: profile-generated-assets-${{ github.ref }}
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -20,6 +24,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
       - name: Generate light and dark contribution snakes
         uses: Platane/snk@8b7b3e6acef87188f941ed83b47f9da0401b4d17
         with:
@@ -36,5 +42,6 @@ jobs:
             echo "Contribution snake is already up to date."
           else
             git commit -m "Update contribution snake"
-            git push
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push origin "$GITHUB_REF_NAME"
           fi
